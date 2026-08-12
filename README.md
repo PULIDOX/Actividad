@@ -1,2 +1,2 @@
-esto es una actividad
+esto es una actividad PULIDO
 esto es un mensaje 
